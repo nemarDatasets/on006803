@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NeuroTechs Dataset for Stem Skills",
-  "description": "This dataset contains EEG recordings collected as part of the NeuroTechs project examining STEM skills. Data were acquired using the Unicorn EEG device and converted to BIDS format, with signal values expressed in microvolts. The dataset is intended to support research on neural correlates of STEM-related cognitive processes.",
-  "methods_description": "EEG data were recorded using the Unicorn API for Python, with raw values transformed into microvolts.",
+  "description": "An EEG dataset from the NeuroTechs group, collected in the context of STEM (science, technology, engineering and mathematics) skills. Recordings were acquired with a Unicorn wearable EEG system through its Python API, and values are provided in microvolts. The dataset is organized according to BIDS with HED annotations.",
+  "methods_description": "EEG data were acquired with the Unicorn API for Python, and raw values were converted to microvolts.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,15 @@
       "term": "EEG"
     },
     {
-      "term": "STEM education"
+      "term": "STEM skills"
     },
     {
-      "term": "cognitive neuroscience"
+      "term": "wearable EEG"
     },
     {
-      "term": "BIDS"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -55,7 +57,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.5 GB (357 files)"
+    "1.39 GB (357 files)"
   ],
   "formats": [
     ".ai",
